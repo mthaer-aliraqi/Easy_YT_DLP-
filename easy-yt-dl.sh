@@ -25,6 +25,11 @@ quick_fix(){
     install_tool $tool
     
     # run python from .venv
+    # create if  virtual environment not exist
+    if [ -d "$HOME/.venv" ];then
+        python3 -m venv .venv 
+    fi
+    # activate it
     source ~/.venv/bin/activate
     sleep 1
 
@@ -190,7 +195,10 @@ audio(){
     python_maintance yt-dlp -x --audio-format mp3 --audio-quality "$audio_q" -o "$2/%(title)s.%(ext)s" "$1"   
 }
 
-
+# if venv not activated then activate it
+if ! echo "$VIRTUAL_ENV";then
+    source "$HOME/.venv"
+fi
 
 echo "welcome to youtube-video/audio-downloader with python "
 echo "this script suppose to make the tool [ yt-dlp ] (youtube downloader) simpler easier to use."
@@ -199,8 +207,7 @@ echo
 echo "--------------------------------------------------"
 echo "🚨 warning: this tool is safe and the script works but if they caused any damage to your device,"
 echo "🚨 i am not responsible about any hardware or software damage or issues."
-echo "🚨 you use it at your own risk"
-echo "🚨 I bear no responsibility for any misuse of this tool, including downloading restricted content, copyrighted music, or causing harm to others."
+echo "🚨 you use it at your own risk #"
 echo "--------------------------------------------------"
 echo
 
