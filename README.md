@@ -16,7 +16,7 @@ This script makes the Python library yt-dlp easier to use — just 4 clear, huma
 
 ## Summary (how to use) (GUI)
 
-1. download the GUI folder
+1. download the 'GUI_TOOL' folder
 2. run main.py
 
 ## Life story (nobody will care about this)
