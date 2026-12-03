@@ -10,9 +10,9 @@ This script makes the Python library yt-dlp easier to use — just 4 clear, huma
 
 1. Install `python3`, `deno`, `python`, and `ffmpeg` on Linux. If you haven't, the script will handle it with a quick-fix option.
 2. Make sure the library is installed in the `.venv` directory. You can do that by running `source .venv/bin/activate`.
-3. Then run `pip install --upgrade yt-dlp` — this installs the library into `.venv/`.
-4. Download this script, make it executable, and run it from the terminal.
-5. You can create a shortcut (application link): set the script path, and in advanced options check "Run in terminal".
+ Then run `pip install --upgrade yt-dlp` — this installs the library into `.venv/`.
+3. Download this script, make it executable, and run it from the terminal.
+4. You can create a shortcut (application link): set the script path, and in advanced options check "Run in terminal".
 
 ## Life story (nobody will care about this)
 
