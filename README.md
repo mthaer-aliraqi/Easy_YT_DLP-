@@ -14,11 +14,6 @@ This script makes the Python library yt-dlp easier to use — just 4 clear, huma
 3. Download this script, make it executable, and run it from the terminal.
 4. You can create a shortcut (application link): set the script path, and in advanced options check "Run in terminal".
 
-## Summary (how to use) (GUI)
-
-1. download the 'GUI_TOOL' folder
-2. run main.py
-
 ## Life story (nobody will care about this)
 
 This script took me about 4 hours. I'm still learning how to use shell and bash, and I put a little effort into this one because I needed a YouTube downloader.
